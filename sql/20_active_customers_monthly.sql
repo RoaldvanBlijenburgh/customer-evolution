@@ -24,6 +24,7 @@ active as (
   union all
   select * from consumption
 )
+-- final select query
 select
   month,
   customer_country,
